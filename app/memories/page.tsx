@@ -86,7 +86,7 @@ export default async function MemoriesPage() {
             </div>
           )}
         </section>
-        <p className="mt-4 text-xs leading-5 text-slate-500">Memory is optional. Avoid saving passwords, payment details, or other highly sensitive information. Deleting a saved memory removes that record from this app's database.</p>
+        <p className="mt-4 text-xs leading-5 text-slate-500">Memory is optional. Avoid saving passwords, payment details, or other highly sensitive information. Deleting a saved memory removes that record from this app&apos;s database.</p>
       </div>
     </main>
   );
