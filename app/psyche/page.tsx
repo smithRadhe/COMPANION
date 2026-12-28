@@ -36,7 +36,7 @@ export default async function PsychePage() {
           <div>
             <p className="text-sm text-slate-500">Companion workspace</p>
             <h1 className="text-2xl font-bold">Personality & psyche engine</h1>
-            <p className="mt-1 text-sm text-slate-600">Review the fictional character-state values and adjust each companion's starting baseline.</p>
+            <p className="mt-1 text-sm text-slate-600">Review the fictional character-state values and adjust each companion&apos;s starting baseline.</p>
           </div>
           <Link href="/" className="rounded-lg border bg-white px-3 py-2 text-sm">Back to chats</Link>
         </div>
