@@ -86,7 +86,7 @@ export default async function CharactersPage() {
 
         <aside className="h-fit rounded-2xl bg-white p-5 shadow-sm">
           <h2 className="text-lg font-semibold text-[#111b21]">Create a companion</h2>
-          <p className="mb-4 mt-1 text-sm text-[#667781]">Define the character's identity, personality and boundaries.</p>
+          <p className="mb-4 mt-1 text-sm text-[#667781]">Define the character&apos;s identity, personality and boundaries.</p>
           <form action={createCharacterAction} className="space-y-3">
             <Field label="Name *" name="name" placeholder="e.g. Maya" required />
             <Field label="Identity" name="identity" placeholder="Who are they?" />
